@@ -6,6 +6,7 @@ public class FinallyExample {
         int b=0;
         int res=0;
         try {
+            //added some code
             System.out.println("Inside try block before division operation");
             res = a / b;
             System.out.println("Inside try block after division operation");
@@ -18,5 +19,6 @@ public class FinallyExample {
             System.out.println("res is : " + res);
             System.out.println("finally always executes");
         }
+        //added some code
     }
 }

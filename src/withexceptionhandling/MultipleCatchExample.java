@@ -5,10 +5,10 @@ public class MultipleCatchExample {
         int a=10;
         int b=10;
         int res=0;
+        // added some code
         try{
             res=a/b;
             System.out.println("res is : "+res);
-
             String msg1 = "hi hello";
             String msg2 = null;
             System.out.println("length of msg1 is : "+msg1.length());
@@ -19,10 +19,10 @@ public class MultipleCatchExample {
         } catch (NullPointerException e){
             System.out.println("Exception occurred : "+e.getMessage()+"------"+e.getClass());
         }
-
         // generic catch block
 //        catch (Exception e){
 //            System.out.println("Exception occurred : "+e.getMessage()+"------"+e.getClass());
 //        }
+        //added some code
     }
 }

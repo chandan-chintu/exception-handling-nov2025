@@ -7,6 +7,7 @@ public class ThrowsExample {
             throw new ArithmeticException("a is 10 and it is unchecked exception");
         }
         if(a==20){
+            //added some code
             throw new InterruptedException("a is 20 and it is checked exception");
         }
         if(a==30){
@@ -22,5 +23,6 @@ public class ThrowsExample {
         } catch (Exception e){
             System.out.println("Exception occurred : "+e.getMessage()+"------"+e.getClass());
         }
+        //added some code
     }
 }
